@@ -1,0 +1,6 @@
+step 1: start
+step 2: declare the variables x ,y and sum
+step 3: reading the values 
+step 4:adding the values and assigning to the variable sum
+step 5: displaying the sum value
+step 6: stop
